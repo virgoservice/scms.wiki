@@ -1,1 +1,1 @@
-[贵州塞拉科技有限公司](http://www.seelecloud.com)
+<center>[贵州塞拉科技有限公司](http://www.seelecloud.com)</center>
